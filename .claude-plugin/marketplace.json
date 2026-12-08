@@ -1,0 +1,14 @@
+{
+  "name": "sellide-plugins",
+  "description": "셀리드 사용자를 위한 Claude 플러그인 목록입니다.",
+  "owner": {
+    "name": "셀리드"
+  },
+  "plugins": [
+    {
+      "name": "sellide-manual",
+      "source": "./plugins/sellide-manual",
+      "description": "셀리드 화면 사용법을 쉬운 말로 알려 주는 안내서입니다."
+    }
+  ]
+}
